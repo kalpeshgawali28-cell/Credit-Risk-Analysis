@@ -25,7 +25,7 @@ This project analyzes loan application data to identify patterns associated with
 - Loan Type 2 default rate: 34.54%
 
 ## Dashboard
-See `Dashboard_Screenshot.png` for the Power BI dashboard.
+See `Screenshot%202026-12-31%20200716.png` for the Power BI dashboard.
 
 ## Disclaimer
 Findings represent associations in the dataset and do not establish causation. Some data-quality issues and missing values require further investigation.
