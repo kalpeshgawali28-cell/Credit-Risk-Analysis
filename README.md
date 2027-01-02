@@ -6,7 +6,6 @@ This project analyzes loan application data to identify patterns associated with
 ## Tools & Technologies
 - Python
 - Pandas
-- Matplotlib / Seaborn
 - Power BI
 - Excel
 
