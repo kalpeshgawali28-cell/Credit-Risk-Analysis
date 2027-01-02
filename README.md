@@ -1,3 +1,4 @@
+<img width="1185" height="684" alt="image" src="https://github.com/user-attachments/assets/b2d23cf3-8202-405e-874a-47edbc8ec1d3" />
 # Credit Risk Analysis
 
 ## Project Overview
