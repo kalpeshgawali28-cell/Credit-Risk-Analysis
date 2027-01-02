@@ -24,6 +24,9 @@ This project analyzes loan application data to identify patterns associated with
 - Extremely High DTI group default rate: 42.74%
 - Loan Type 2 default rate: 34.54%
 
+## Python Code
+[View Python Analysis Code](risk.project.py)
+
 ## Dashboard
 See `Screenshot%202026-12-31%20200716.png` for the Power BI dashboard.
 
